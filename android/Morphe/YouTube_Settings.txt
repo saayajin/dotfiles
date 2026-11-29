@@ -98,7 +98,7 @@
 "shorts_quality_default_wifi": 1080,
 "shorts_remember_playback_speed": true,
 "splash_screen_style": "disabled",
-"spoof_video_streams_client_type": "android_vr_sabr",
+"spoof_video_streams_client_type": "tv_simply",
 "swipe_ignore_when_locked": true,
 "swipe_left_zone": "brightness",
 "swipe_right_zone": "volume",
