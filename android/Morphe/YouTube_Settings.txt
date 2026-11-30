@@ -87,7 +87,6 @@
 "sb_interaction": "ignore",
 "sb_intro": "ignore",
 "sb_outro": "ignore",
-"sb_sponsor": "manual-skip",
 "sb_toast_on_connection_error": false,
 "sb_track_skip_count": false,
 "searchbar_type": "extra_wide",
